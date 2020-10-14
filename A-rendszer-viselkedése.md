@@ -1,5 +1,5 @@
 ## A rendszer viselkedése
-A rendszer viselkedésének tervezéséhez minden use-case-hez külön szekvencia diagramot készítettünk az átláthatóság kedvéért.
+A rendszer viselkedésének tervezéséhez minden use-case-hez külön szekvencia diagramot készítettünk az átláthatóság kedvéért. Mindegy rövid és átlátható működét ábrázol, így nem tartottuk szükségesnek leírni a működést.
 
 #### Regisztráció
 <p align="center">
