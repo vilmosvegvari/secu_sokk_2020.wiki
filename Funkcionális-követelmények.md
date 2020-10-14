@@ -7,7 +7,8 @@ A feladat kiírása alapján könnyen meghatározhatóak a programmal szemben el
 * felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni
 * a rendszerben legyen adminisztrátor felhasználó, aki tud adatokat módosítani, törölni
 
-![1. ábra](https://imgur.com/a/8UZBICi)
+![1. ábra](https://i.imgur.com/KR4g7n5.png)
+<p align="center">1. ábra</p>
 
 Mivel a feladat kiírása nem tér ki a vásárlás menetének ponstos specifikálására, ezért a tervezés során, a csapat úgy döntött, hogy a “vásárlás” funkció egyenértékű a képek letöltésével. Külön kosár, vásárlási nézetek nélkül.
 
