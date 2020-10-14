@@ -3,7 +3,7 @@ Welcome to the secu_sokk_2020 wiki!
 # Tervezés
 
 ## Követelmények
-* [Funkcionális követelmények](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Funkcionalis_kovetelmenyek/)
+* [Funkcionális követelmények](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Funkcion%C3%A1lis-k%C3%B6vetelm%C3%A9nyek)
 * Biztonsági követelmények
 * Threat assessment
   * Assetek felsorolása
