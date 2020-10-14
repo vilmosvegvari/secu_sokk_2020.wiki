@@ -1,14 +1,14 @@
 Abuse case-ek a **STRIDE** keretrendszer alapján:
 
 **Megszemélyesítés (Spoofing)**
--   A vásárló átírja egy feltöltött képnek az árát, pedig ezt csak egy adminisztrátor teheti meg.
+-   A vásárló átírja egy feltöltött képnek a nevét, pedig ezt csak egy adminisztrátor teheti meg.
 -   Egy vásárló egy másik vásárló nevében ír kommentet.
 
 **Hamisítás (Tampering)**
--   Egy rosszindulatú felhasználó átírja egy más által készített komment tartalmát.
+-   Egy rosszindulatú felhasználó átírja egy más felhasználó által készített komment tartalmát.
 
 **Tevékenységek letagadása (Repudiation)**
--   Egy vásárló illetlen (ÁSZF-be ütköző) képet tölt fel, és a feltöltés nem jelenik meg a tevékenységnaplóban.
+-   Egy vásárló illetlen (ÁSZF-be ütköző) képet tölt fel, és az feltöltés nem jelenik meg a tevékenységnaplóban.
 -   Egy felhasználó kommentet fűz egy képhez, és nem jelenik meg mint szerző.
 
 **Információ szivárgás (Information disclosure)**
