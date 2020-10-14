@@ -6,8 +6,8 @@ Welcome to the secu_sokk_2020 wiki!
 * Funkcionális követelmények
 * Biztonsági követelmények
 * Threat assessment
-  * Assetek megállapítása
-  * Támadó modell kidolgozása
+  * Assetek felsorolása
+  * Támadó modell
 * Szükséges biztonsági funkcionalitások
 
 ## Architektúra tervek
