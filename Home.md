@@ -9,13 +9,13 @@
 * [Szükséges biztonsági funkcionalitások](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Sz%C3%BCks%C3%A9ges-biztons%C3%A1gi-funkcionalit%C3%A1sok)
 
 ## Architektúra tervek
-* A rendszer struktúrája
-* A rendszer viselkedése
+* [A rendszer struktúrája](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/A-rendszer-strukt%C3%BAr%C3%A1ja)
+* [A rendszer viselkedése](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/A-rendszer-viselked%C3%A9se)
 
 ## Tesztelési terv
-* A tesztelés határai
-* A tesztelés célja
-* Tesztesetek
+* [A tesztelés határai](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/A-tesztel%C3%A9s-hat%C3%A1rai)
+* [A tesztelés célja](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/A-tesztel%C3%A9s-c%C3%A9lja)
+* [Tesztesetek](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Tesztesetek)
 
 
 ## Felhasznált technológiák
