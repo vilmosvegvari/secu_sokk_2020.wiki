@@ -3,7 +3,7 @@ A szervert a SpringBoot keretrendszer segítségével Kotlin nyelven implementá
 
 ## Endpoints
 
-A bejelentkezés és regisztrálás endpointokon kívűl mindegyikhez kell felhasználó azonosítás. A kliens a következő endpoint-okat használja.
+A bejelentkezés és regisztrálás endpointokon kívűl mindegyikhez kell felhasználó azonosítás. Bejelentkezés után a kliens eltárol egy jwt tokent, amit az összes kérés fejlécébe beletesz. A kliens a következő endpoint-okat használja.
 
 ## Authentication
 ### Bejelentkezés
