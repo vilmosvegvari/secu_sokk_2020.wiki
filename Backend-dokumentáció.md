@@ -1,4 +1,3 @@
-# Backend dokumentáció
 A szervert a SpringBoot keretrendszer segítségével Kotlin nyelven implementáltuk. *Nemtommi* segítségével mindenhonnan elérhetővé tettük, így a kliens a *insert url here* címen kommunikál vele http kérésekkel. A parser-t egy Docker image-be csomagoltuk és kitelepítettük a *insert server here*-re, így a szerver könnyedén el tudja végezni a caff fájlok átalakítását.
 
 ## Endpoints
