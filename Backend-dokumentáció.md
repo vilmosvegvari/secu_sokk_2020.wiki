@@ -102,6 +102,9 @@ A bejelentkezés és regisztrálás endpointokon kívűl mindegyikhez kell felha
 ### ![](https://github.com/vilmosvegvari/secu_sokk_2020/blob/master/database_tables.png)
 
 Az enumok az alábbi értékeket vehetik fel:
+
 TagType: TAG, CAPTION
+
 Role: USER, ADMIN
+
 Caff status: PROCESSING, OK, BAD_FILE
