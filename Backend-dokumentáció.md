@@ -84,9 +84,12 @@ A bejelentkezés és regisztrálás endpointokon kívűl mindegyikhez kell felha
 ### Feltöltése
 * Api: baseUrl/api/upload
 * Http method: PUT
-* Response body: caff fájl
+* Response body: {generált fájlnév, eredeti fájlnév, fájlméret, id}
 * Jogosultság: user
-* Működése: Elmenti a caff fájlt, majd átadja a parser-nak, ami feldolgozza. Ha hibás a fájl akkor ennek megfelelően módosítja az adatbázist.
+* Működése: A feltöltött állományt elmenti a merevlemezre. Generál neki véletlenszerűen egy 20 karakter hosszú fájlnevet*, majd létrehoz egy adatbázisbejegyzést, amiben eltárolja az eredeti fájlnevet, a fájl méretét, a generált fájlnevet és állapotnak pedig `PROCESSING`-et állít be. Ezután elkezdődik a háttérben a .caff fájl feldolgozása. Meghívódik a natív parser program, és annak a kimenetétől függően frissül a feltöltött caffhoz tartozó adatbázis bejegyzés. Ha a program hiba nélkül lefutott (kimeneti kód 0), akkor helyes caff fájl lett feltöltve, legenerálódtak a szükséges fájlok (előnézeti kép, mozgókép, json) és feldolgozza a kép adatait tartalmazó .json fájlt, majd ezen adatok alapján frissíti az adatbázist, és átállítja a caff állapotát `OK`-ra. Ha a natív parser nem tudta feldolgozni a képet (kimeneti kód nem 0), akkor a fájl státuszát `BAD_FILE`-ra állítja az adatbázisban.
+
+*Megjegyzés: A natív parser futtatása rendszerszintű hívást igényel, aminek egyik paramétere a feldolgozandó fájl neve. Annak érdekében, hogy az _Injection_ támadásokat kivédjük, egy random generált fájlnévvel mentjük el a feltöltött állományokat.
+
 
 ### CAFF letöltése
 * Api: baseUrl/api/download/{id}
