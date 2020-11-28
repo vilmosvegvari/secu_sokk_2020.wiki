@@ -93,21 +93,21 @@ A bejelentkezés és regisztrálás endpointokon kívűl mindegyikhez kell felha
 * Http method: GET
 * Response body: Maga a feltöltött .caff fájl.
 * Jogosultság: user
-* Működése: Kikeresi az adatbázisból az adott id-vel rendelekező caff-ot, majd a visszaadja a hozzá tartozó bináris caff fájlt a merevlemezről. A response header-hez hozzád egy `Content-disposition: attachment` flag-et, így jelezve a böngészőnek, hogy ez egy letöltendő állomány. Ha nem található ilyen id-vel caff, vagy a parser szerint hibás, akkor 404-es állapotkódot ad vissza.
+* Működése: Kikeresi az adatbázisból az adott id-vel rendelekező caff-ot, majd visszaadja a hozzá tartozó bináris caff fájlt a merevlemezről. A response header-hez hozzád egy `Content-disposition: attachment` flag-et, így jelezve a böngészőnek, hogy ez egy letöltendő állomány. Ha nem található ilyen id-vel caff, vagy a parser szerint hibás, akkor 404-es állapotkódot ad vissza.
 
 ### Előnézeti kép letöltés
 * Api: baseUrl/api/download/thumbnail/{id}
 * Http method: GET
 * Response body: A generált előnézeti kép (PNG formátumban)
 * Jogosultság: user
-* Működése: Kikeresi az adatbázisból az adott id-vel rendelekező caff-ot, majd a visszaadja a hozzá tartozó, már legenerált előnézeti képet a merevlemezről. Ha nem található ilyen id-vel caff, akkor 404-es állapotkóddal ad vissza. A response header-hez hozzád egy `Content-Type: image/png` flag-et, így jelezve a böngészőnek, hogy ez egy megjelenítendő kép. Ha nem található ilyen id-vel caff, vagy még a parser nem végzett/hibás caff állományt talált, akkor 404-es állapotkódot ad vissza.
+* Működése: Kikeresi az adatbázisból az adott id-vel rendelekező caff-ot, majd visszaadja a hozzá tartozó, már legenerált előnézeti képet a merevlemezről. Ha nem található ilyen id-vel caff, akkor 404-es állapotkóddal ad vissza. A response header-hez hozzád egy `Content-Type: image/png` flag-et, így jelezve a böngészőnek, hogy ez egy megjelenítendő kép. Ha nem található ilyen id-vel caff, vagy még a parser nem végzett/hibás caff állományt talált, akkor 404-es állapotkódot ad vissza.
 
 ### Generált mozgókép letöltése
 * Api: baseUrl/api/download/{id}
 * Http method: GET
 * Response body: A generált mozgókép (GIF formátumban)
 * Jogosultság: user
-* Működése: Kikeresi az adatbázisból az adott id-vel rendelekező caff-ot, majd a visszaadja a hozzá tartozó, már legenerált mozgóképet a merevlemezről. A response header-hez hozzád egy `Content-Type: image/gif` flag-et, így jelezve a böngészőnek, hogy ez egy megjelenítendő kép. Ha nem található ilyen id-vel caff, vagy még a parser nem végzett/hibás caff állományt talált, akkor 404-es állapotkódot ad vissza.
+* Működése: Kikeresi az adatbázisból az adott id-vel rendelekező caff-ot, majd visszaadja a hozzá tartozó, már legenerált mozgóképet a merevlemezről. A response header-hez hozzád egy `Content-Type: image/gif` flag-et, így jelezve a böngészőnek, hogy ez egy megjelenítendő kép. Ha nem található ilyen id-vel caff, vagy még a parser nem végzett/hibás caff állományt talált, akkor 404-es állapotkódot ad vissza.
 
 
 
