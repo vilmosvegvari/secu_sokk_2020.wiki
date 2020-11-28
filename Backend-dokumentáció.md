@@ -1,4 +1,4 @@
-A szervert a SpringBoot keretrendszer segítségével Kotlin nyelven implementáltuk. *Nemtommi* segítségével mindenhonnan elérhetővé tettük, így a kliens a *insert url here* címen kommunikál vele http kérésekkel. A parser-t egy Docker image-be csomagoltuk és kitelepítettük a *insert server here*-re, így a szerver könnyedén el tudja végezni a caff fájlok átalakítását.
+A szervert a SpringBoot keretrendszer segítségével Kotlin nyelven implementáltuk. A klien és szerver is lokális környezetben futtatva http kérésekkel kommunikál. A szerver *nemtomhogy* kommunikál a parserral, ami el tudja végezni a caff fájlok átalakítását.
 
 ## Endpoints
 
