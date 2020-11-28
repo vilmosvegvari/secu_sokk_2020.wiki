@@ -1,0 +1,1 @@
+Ezen az oldalon lesz a frontend dokumentációja.
