@@ -41,7 +41,13 @@ A program főbb funkcióinak automatikus az ellenőrzéséhez, a [googletest](ht
 | TestBadStringsFile| A `bad_strings.caff` fájlt beolvasva azt várjuk, hogy `BadFileFormatException` dobódjon, a hibaüzenet pedig információt tartalmazzon arról, hogy a fájlban lévő tag-ek formátumával van gond. |
 | TestBadLengthFile| A `bad_length.caff` fájlt beolvasva azt várjuk, hogy `BadFileFormatException` dobódjon, a hibaüzenet pedig információt tartalmazzon arról, hogy a fájlban lévő mezők hosszával van gond. |
 
+A teszteket a fejlesztés korai szakaszától használtuk, így garantálva, hogy az elvárt funkciók helyesen működjenek. A tesztek helyes lefutásának végeredménye:
+![gtest](https://user-images.githubusercontent.com/44224289/100551846-a7aa6a00-3283-11eb-9157-ff5d3cfc6fef.PNG)
+
 ## Tesztelés
+
+### CppCheck
+A CLion fejlesztő környezetet használtuk, amiben beépülő [plugin](https://plugins.jetbrains.com/plugin/8143-cppcheck)-ként elérhető a [CppCheck](http://cppcheck.sourceforge.net/) nevű static analysis eszköz. Ez rámutatott a fejlesztés során felmerülő szintaktikai hibákra, bug-okra, helytelen kódhasználatra, így garantálva a megszületett kód minőségét.
 
 ### Valgrind
 
