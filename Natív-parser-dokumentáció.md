@@ -113,3 +113,5 @@ A Valgrind memory leak-et egyik esetben sem talált. Az ImageMagick osztályon b
 A kész modult az _AFL fuzzer_ tool segítségével teszteltük dinamikusan. A tesztelést az általunk generált CAFF formátumú fájlokkal végeztük, ugyanis a kiadott minta fájlok a teszteléshez nem megfelelő méretűek voltak (az AFL fuzzer maximum 16x16 pixeles képeket ajánl bemenetként).
 
 A tesztelést 4 szálon végeztük 16 órán keresztül, ezalatt ~65 millió bemenetet próbált végig. Ez idő alatt egyetlen crash-t sem talált az elkészült programban.
+
+![AFL_image](https://user-images.githubusercontent.com/37271364/100552570-61a3d500-3288-11eb-81ef-70cbb126c89c.png)
