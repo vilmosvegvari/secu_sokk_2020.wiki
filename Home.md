@@ -1,4 +1,9 @@
 # Tervezés
+<details>
+  <summary>
+A házifeladat első leadásának dokumentációja.
+  </summary>
+
 
 ## Követelmények
 * [Funkcionális követelmények](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Funkcion%C3%A1lis-k%C3%B6vetelm%C3%A9nyek)
@@ -17,10 +22,17 @@
 * [A tesztelés célja](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/A-tesztel%C3%A9s-c%C3%A9lja)
 * [Tesztesetek](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Tesztesetek)
 
-## Dokumentáció
+</details>
+
+# Dokumentáció
+<details>
+<summary>
+A házifeladat teljes beadásának dokumentációja.
+</summar>
 * [Backend](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Backend-dokument%C3%A1ci%C3%B3)
 * [Natív parser dokumentáció](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Nat%C3%ADv-parser-dokument%C3%A1ci%C3%B3)
 * [Frontend](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Frontend-dokument%C3%A1ci%C3%B3)
+</details>
 
 
 ## Felhasznált technológiák
