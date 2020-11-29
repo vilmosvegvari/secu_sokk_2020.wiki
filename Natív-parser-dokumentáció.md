@@ -13,8 +13,29 @@ A könnyebb felhasználás érdekében, a parser **Docker image** formájában i
 ## Felépítés
 (részei)
 
+## A teszteléshez használt fájlok
+| Fájlnév | Leírás |
+|--|--|
+| 1.caff | A tárgy moodle oldalán megadott, teszteléshez használandó példafájlok közül, az egyik. |
+| valid.caff | Egy normál CAFF fájl, helyes adatokkal, speciális karaktereket nélkül |
+| big.caff | Minden számot tartalmazó helyen a lehető legnagyobb érték van jelen |
+| bad_strings.caff | A caption végén nincs \n. A tagek után nincs \0, de van benne \n és tartalmaznak speciális karaktereket (pl. ♫☻•) |
+| bad_length.caff | A header-ekben nem az adatnak megfelelő méret beállítva. Animációk száma nem egyezik a headerben lévővel |
+
 ## Googletest
 (unit tesztek)
+
+A program főbb funkcióinak automatikus az ellenőrzéséhez, a [googletest](https://github.com/google/googletest) könytárat felhasználva, unit teszteket írtunk. A kiemelten fontosnak tartott, ellenőrizendő funkcióknak a következőket választottuk:
+
+|Teszt neve| Működés |
+|--|--|
+| TestParseCIFF | A tárgy moodle oldalán megadott, teszteléshez használandó példafájlok közül, az `1.caff` nevű fájlt beolvassa, majd az első CIFF-et, ami megtalálható benne feldolgozza. Ezután ellenőrzi, hogy a helyes, elvárt értékeket olvasta-e ki (caption, tag-ek, méretek, első pixel értéke). |
+| TestGenerateJSONFromCIFF| Beolvassa az `1.caff` fájlt, majd a legelső CIFF-et feldolgozza, és generál belőle egy JSON-t, amit a program futtatása során fájlba lehet írni. Végül ellenőrzi, hogy a kapott JSON objektum megegyezik-e az elvárttal. |
+| TestParseCAFF| Beolvassa az `1.caff` fájlt és feldolgozza a teljes CAFF-ot. Ellenőrzi, hogy a helyes adatokat olvasta-e ki belőle (creator, date, animációk száma) |
+| TestGeneratesFiles| Beolvassa az `1.caff` fájlt, és ellenőrzi, hogy a teljes feldolgozási folyamat végén létrejöttek-e a megfelelő fájlok, a megfelelő helyen (.png, .gif, .json) |
+| TestBigFile| A `big.caff` fájlt beolvasva azt várjuk, hogy `BadFileFormatException` dobódjon, a hibaüzenet pedig információt tartalmazzon arról, hogy a fájlban lévő méretekkel van gond. |
+| TestBadStringsFile| A `bad_strings.caff` fájlt beolvasva azt várjuk, hogy `BadFileFormatException` dobódjon, a hibaüzenet pedig információt tartalmazzon arról, hogy a fájlban lévő tag-ek formátumával van gond. |
+| TestBadLengthFile| A `bad_length.caff` fájlt beolvasva azt várjuk, hogy `BadFileFormatException` dobódjon, a hibaüzenet pedig információt tartalmazzon arról, hogy a fájlban lévő mezők hosszával van gond. |
 
 ## Tesztelés
 (AFL, Valgrind)
