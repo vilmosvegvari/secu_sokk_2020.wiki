@@ -13,12 +13,28 @@ A könnyebb felhasználás érdekében, a parser **Docker image** formájában i
 _Megjegyzés:_ A képek generálásához használt ImageMagick osztály, nagyszerű eszközkészlete mellett, több ismert hibát is tartalmaz ([ImageMagick Security Policy](https://imagemagick.org/script/security-policy.php)). Az általunk választott képformátumok generálásához nem találtunk jobb megoldást, így a _Security Policy_-ban található megfontolásokat figyelembe véve, egy elkülönített Docker containerben tettük futtathatóvá a komponenst. Ezzel minimalizáltuk a többi komponenshez való hozzáférést, így megnövelve a biztonságát.
 
 ## Program felépítés
-(részei)
+
+### Program struktúrája
+A project a parser könyvtárra és az azt tesztelő komponensre oszlik, ezek külön buildelhetőek és futtathatóak a megfelelő CMake parancsok segítségével.
+
+A CAFF fájlok kezelését alapvetően a `CAFF` és `CIFF` osztály végzi, viszont a projektben való könnyebb használat érdekében a `main.cpp` file tartalmaz egy egyszerűbb argumentum parsoló komponenst.
+
+Az így elkészült program argumentumként várja a bemeneti fájl elérési útját és az esetleges kimeneti elérési utat. Ennek a feldolgozását a C++ beépített `getopt` függvényével végzi el. Ezután példányosítja a kapott bemenetekkel a `CAFF` könyvtárat, majd meghívja a parsoláshoz szükséges függvényeit.
+
+A `CAFF` interface-e két függvényt tartalmaz:
+```cpp
+void parseCaff();
+void generateFiles();
+```
 
 ### Biztonsági megfontolások
+A _Memory corruption exercise_ gyakorlaton elhangzottak szerint az execute-able elkészítése közben bekapcsoltuk a _GCC stack protection_  valamint a _Position independent code_ (-fPIC) feature-jét a CMake tool segítségével, így fordítás közben ezek a technológiák mindig alkalmazásra kerülnek.
 
-ellenőrzések
-flagek
+```cmake
+# protection
+add_compile_options("-fstack-protector-strong")
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+```
 
 ## A teszteléshez használt fájlok
 | Fájlnév | Leírás |
