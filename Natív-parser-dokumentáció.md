@@ -27,6 +27,29 @@ void parseCaff();
 void generateFiles();
 ```
 
+A hibák kezelésére definiáltunk egy saját hiba osztályt `BadFileFormatException`, aminek a segítségével tudjuk jelezni ha egy file nem felel meg az elvárt feltételeknek.
+
+A C++ nyelv nem tartalmaz _n byte_ hosszú integer-ek stream-ből való beolvasásására beépített megoldást, ezért a következő template segédfüggvényt hoztuk létre:
+```cpp
+template<class T = int64_t>
+inline T readInt(std::istream &file) {
+    T number;
+    file.read(reinterpret_cast<char *>(&number), sizeof(T));
+    if (file.fail()) {
+        throw BadFileFormatException("Too short file!");
+    }
+    return number;
+}
+```
+
+A CAFF/CIFF fájlok dokumentációja _"ASCII character"_-ként definiálja az egyes stringek tartalmát, ez viszont tartalmazhat nem _printable _ character-t. Hogy az ebből adódó hibákat elkerüljük, a következő segédfüggvénnyel eltávolítjuk ezeket a karaktereket a stringekből:
+```cpp
+inline std::string convertString2Printable(const std::string &str) {
+    return std::regex_replace(str, std::regex("[^ -~]+"), "");
+}
+```
+Az egyes mezők beolvasását, ahol a konkrét mező méret nincs, csak az egész blokk mérete van megadva, fájl végéig végezzük, és ez után ellenőrizzük hogy érvényes adatokat olvastunk-e be.
+
 ### Biztonsági megfontolások
 A _Memory corruption exercise_ gyakorlaton elhangzottak szerint az execute-able elkészítése közben bekapcsoltuk a _GCC stack protection_  valamint a _Position independent code_ (-fPIC) feature-jét a CMake tool segítségével, így fordítás közben ezek a technológiák mindig alkalmazásra kerülnek.
 
@@ -35,6 +58,8 @@ A _Memory corruption exercise_ gyakorlaton elhangzottak szerint az execute-able 
 add_compile_options("-fstack-protector-strong")
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 ```
+
+A fájlok beolvasásánál, éltünk azzal a feltételezéssel, hogy az egyes ``length/size` értékek amik a blokkok méretét adják meg egy 8byte méretű integerben, ha nagyobb értéket tartalmaznak mint a parsolandó fájl mérete byte-ban, akkor a fájl nem lehet valid így hibát dobunk minden ilyen esetben.
 
 ## A teszteléshez használt fájlok
 | Fájlnév | Leírás |
