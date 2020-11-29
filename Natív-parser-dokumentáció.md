@@ -10,8 +10,14 @@ A ImageMagick könyvtárat a felhasználónak külön kell telepíteni, a többi
 
 A könnyebb felhasználás érdekében, a parser **Docker image** formájában is elérhető [link](https://github.com/vilmosvegvari/secu_sokk_2020/releases/tag/v0.1.4).
 
+_Megjegyzés:_ A képek generálásához használt ImageMagick osztály, nagyszerű eszközkészlete mellett, több ismert hibát is tartalmaz ([ImageMagick Security Policy](https://imagemagick.org/script/security-policy.php)). Az általunk választott képformátumok generálásához nem találtunk jobb megoldást, így a _Security Policy_-ban található tanácsokat figyelembe véve, egy elkülönített Docker containerben tettük futtathatóvá a komponenst. Ezzel minimalizáltuka többi komponenshez való hozzáférést, így megnövelve a biztonságát.
+
 ## Program felépítés
 (részei)
+
+###Biztonsági megfontolások
+ellenőrzések
+flagek
 
 ## A teszteléshez használt fájlok
 | Fájlnév | Leírás |
