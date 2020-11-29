@@ -1,6 +1,6 @@
 ## Teknológia
 
-Az projekthez tartozó frontend elkészítéséhez Angular-t alkalmaztunk.
+Az projekthez tartozó frontend elkészítéséhez Angular-t alkalmaztunk. A felületen felhasznált számos grafikai elem bootstrap 4 alkalmazásával készült.
 
 ## Bejelentkezés
 
