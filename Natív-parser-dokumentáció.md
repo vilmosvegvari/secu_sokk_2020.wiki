@@ -10,7 +10,7 @@ A ImageMagick könyvtárat a felhasználónak külön kell telepíteni, a többi
 
 A könnyebb felhasználás érdekében, a parser **Docker image** formájában is elérhető [link](https://github.com/vilmosvegvari/secu_sokk_2020/releases/tag/v0.1.4).
 
-## Felépítés
+## Program felépítés
 (részei)
 
 ## A teszteléshez használt fájlok
@@ -23,8 +23,6 @@ A könnyebb felhasználás érdekében, a parser **Docker image** formájában i
 | bad_length.caff | A header-ekben nem az adatnak megfelelő méret beállítva. Animációk száma nem egyezik a headerben lévővel |
 
 ## Googletest
-(unit tesztek)
-
 A program főbb funkcióinak automatikus az ellenőrzéséhez, a [googletest](https://github.com/google/googletest) könytárat felhasználva, unit teszteket írtunk. A kiemelten fontosnak tartott, ellenőrizendő funkcióknak a következőket választottuk:
 
 |Teszt neve| Működés |
@@ -38,4 +36,7 @@ A program főbb funkcióinak automatikus az ellenőrzéséhez, a [googletest](ht
 | TestBadLengthFile| A `bad_length.caff` fájlt beolvasva azt várjuk, hogy `BadFileFormatException` dobódjon, a hibaüzenet pedig információt tartalmazzon arról, hogy a fájlban lévő mezők hosszával van gond. |
 
 ## Tesztelés
-(AFL, Valgrind)
+
+### Valgrind
+
+### AFL
