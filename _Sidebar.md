@@ -16,3 +16,4 @@
   * Dokumentáció
     * [Backend](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Backend-dokument%C3%A1ci%C3%B3)
     * [Natív parser dokumentáció](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Nat%C3%ADv-parser-dokument%C3%A1ci%C3%B3)
+    * [Frontend](https://github.com/vilmosvegvari/secu_sokk_2020/wiki/Frontend-dokument%C3%A1ci%C3%B3)
