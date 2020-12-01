@@ -1,4 +1,4 @@
-A szervert a SpringBoot keretrendszer segítségével Kotlin nyelven implementáltuk. A klien és szerver is lokális környezetben futtatva http kérésekkel kommunikál. A szerver *nemtomhogy* kommunikál a parserral, ami el tudja végezni a caff fájlok átalakítását.
+A szervert a SpringBoot keretrendszer segítségével Kotlin nyelven implementáltuk. A klien és szerver is lokális környezetben futtatva http kérésekkel kommunikál. A szerver rendszerhívásokon és fájlműveleteken keresztül kommunikál a parserral, ami el tudja végezni a caff fájlok átalakítását.
 
 ## Endpoints
 
